@@ -3,8 +3,8 @@ Close-Up On Film uses the following technologies:
 * [Git](git-scm.com), distributed version control
 * [Github.com](github.com), git repository hosting service
 * [Jekyll](jekyllrb.com), blog-aware static site generator
-** [Ruby](ruby-lang.org), the programming language behind Jekyll
-** [Markdown](daringfireball.net/projects/markdown), lightweight markup language behind Jekyll
+  * [Ruby](ruby-lang.org), the programming language behind Jekyll
+  * [Markdown](daringfireball.net/projects/markdown), lightweight markup language behind Jekyll
 
 ## Setting up GitHub
 
